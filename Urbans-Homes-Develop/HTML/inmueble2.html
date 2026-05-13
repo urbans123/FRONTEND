@@ -1,0 +1,105 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inmuebles - Urbano Hogar</title>
+  <link rel="stylesheet" href="../CSS/inmuebles2.css">
+  <link rel="icon" href="../IMG/Logo.png">
+</head>
+<body>
+  <div class="Contenedor">
+    <header class="site-header">
+      <div class="brand">
+        <a href="../HTML/index.html"><img src="../IMG/Logo 2.png" alt="Urbano Hogar"></a>
+        <div>
+          <h1>Urbano Hogar</h1>
+          <p>Reserva tu espacio ideal</p>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="../HTML/index.html">Inicio</a></li>
+          <li><a href="../HTML/Inmuebles.html">Inmuebles</a></li>
+          <li class="dropdown">
+            <button class="dropbtn" aria-expanded="false">Usuarios ▾</button>
+            <ul class="dropdown-content" aria-label="submenu">
+              <li><a href="../HTML/Propietarios.html">Propietarios</a></li>
+              <li><a href="../HTML/Admin.html">Admin</a></li>
+            </ul>
+          </li>
+          <li><a href="../HTML/contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-list">
+        <div>
+          <h1>Más inmuebles disponibles</h1>
+          <p>Selecciona el estilo y precio que más se adapte a tus necesidades.</p>
+        </div>
+        <div class="hero-actions">
+          <button class="hero-button active" data-filter="all">Todos</button>
+          <button class="hero-button" data-filter="caro">Caros</button>
+          <button class="hero-button" data-filter="barato">Económicos</button>
+        </div>
+      </section>
+
+      <section class="list-grid inmuebles">
+        <div class="card" data-type="caro">
+          <img src="../IMG/Inmueble caro 1.PNG" alt="Suite premium">
+          <h3>Suite premium</h3>
+          <p>Amplia suite principal con baño en mármol.</p>
+          <div class="precio">
+            <span>Por noche: $399.999 COP</span>
+            <span>Por día: $500.000 COP</span>
+          </div>
+          <button>Reservar</button>
+        </div>
+        <div class="card" data-type="barato">
+          <img src="../IMG/23Captura.PNG" alt="Suite económica">
+          <h3>Suite económica</h3>
+          <p>Habitación con servicios incluidos y excelente confort.</p>
+          <div class="precio">
+            <span>Por noche: $300.000 COP</span>
+            <span>Por día: $360.000 COP</span>
+          </div>
+          <button>Reservar</button>
+        </div>
+        <div class="card" data-type="caro">
+          <img src="../IMG/Inmueble caro 3.PNG" alt="Habitación cómoda">
+          <h3>Habitación cómoda</h3>
+          <p>Habitación amplia con diseño minimalista y baño moderno.</p>
+          <div class="precio">
+            <span>Por noche: $450.000 COP</span>
+            <span>Por día: $550.000 COP</span>
+          </div>
+          <button>Reservar</button>
+        </div>
+        <div class="card" data-type="barato">
+          <img src="../IMG/Inmueble barato 6.PNG" alt="Cuarto económico">
+          <h3>Cuarto económico</h3>
+          <p>Cuarto funcional con baño externo y buen precio.</p>
+          <div class="precio">
+            <span>Por noche: $350.000 COP</span>
+            <span>Por día: $400.000 COP</span>
+          </div>
+          <button>Reservar</button>
+        </div>
+      </section>
+
+      <section class="cart-summary">
+        <button id="verCarrito">Ver carrito</button>
+        <div id="carritoIcono" class="cart-icon">🛒 <span id="carritoCount">0</span></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2025 Urbano Hogar. Todos los derechos reservados.</p>
+    </footer>
+  </div>
+
+  <script src="../JS/inmueble.js"></script>
+</body>
+</html>
